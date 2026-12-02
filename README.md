@@ -14,14 +14,14 @@ Building things. Figuring things out.
 
 ### Certifications
 
-- [Ruby Association Certified Ruby Programmer Silver](https://www.ruby.or.jp/ja/certification/examination/) — Nov 2026
+2026/11  
+Ruby Association Certified Ruby Programmer Silver version 3
 
-### Writing & Notes
+<img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/201538005?key=97d1b7d32ee5aa9c27302239a0f852a3310bd915bcd5bbc84feb0cb9176d9c97" width="100" alt="Ruby Silver">
 
+### Writing & Social
+- [X](https://x.com/tota_runteq80) — X
 - [Qiita](https://qiita.com/tota_0214) — 技術記事
-- [Zenn](https://zenn.dev/tota0214) — 技術検証・学習メモ
-- [note](https://note.com/tota_runteq80) — 個人開発の振り返り
-- [TIL](https://github.com/ToyoTake-0214/TIL) — 日々の学習記録
 
 ---
 
